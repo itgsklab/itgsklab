@@ -2,12 +2,6 @@
   <img src="https://count.getloli.com/get/@itgsklab?theme=rule34" alt="itgsklab profile views" width="300" />
 </div>
 
-<div align="center">
-  <a href="https://itgsklab.github.io/sikangLab/">
-    <img src="assets/sikang-rabbit.png" alt="Sikang Lab rabbit mascot" width="260" />
-  </a>
-</div>
-
 <p align="center"><em>Build, learn, share.</em></p>
 
 <picture>
